@@ -1,0 +1,972 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+}
+body{
+  background: #0d0518;
+}
+body::selection{
+  background: aqua;
+  color: black;
+}
+.container{
+  max-width: 1280px;
+  margin: 0 auto;
+}
+ .navbar { 
+  background: #0d0518;
+ border-bottom: 1px solid rgba(240, 248, 255, 0.075);
+}
+ .navbar-brand  span{
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+}
+.collapse .navbar-nav li a{
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  margin-left: 35px;
+}
+.collapse .navbar-nav li a:hover{
+  color: aqua;
+  text-decoration: underline;
+}
+
+
+section{
+  padding-top: 6rem;
+}
+
+#baner-area {
+  overflow: hidden;
+  padding-bottom: 20px;
+background: #0d0518;
+}
+ .bg-area {
+position: relative;
+}
+ .bg-area .svg-area svg {
+  position: absolute;
+ filter: blur(1px);
+  top: 200px;
+  left: -10rem;
+  animation: retetes 15s linear infinite;
+}
+@keyframes retetes {
+  0%{
+    transform: rotate(0);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+
+.bg-area .svg-area  svg:nth-child(2){
+  height: 12rem;
+  top: 250px;
+  left: -10rem;
+  animation: rotetright 14s linear infinite;
+ }
+ @keyframes rotetright {
+  0%{
+    transform: rotate(360deg);
+  }
+  100%{
+    transform: rotate(0);
+  }
+}
+ .bg-area .svg-area-right svg {
+ position: absolute;
+ filter: blur(1px);
+  top: 200px;
+  right:-10rem;
+  animation: rightrotete 15s linear infinite;
+}
+@keyframes rightrotete {
+  0%{
+    transform: rotate(0);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+ .svg-area-right  svg:nth-child(2){
+ position: absolute;
+  height: 12rem;
+  top: 250px;
+  right:  -10rem;
+  animation: rotetes 14s linear infinite;
+ }
+ @keyframes rotetes {
+  0%{
+    transform: rotate(360deg);
+  }
+  100%{
+    transform: rotate(0);
+  }
+}
+
+
+.bg-area .shedw{
+  width: 100px;
+  height: 100px;
+  background-color: rgba(204, 5, 230, 0.322);
+  box-shadow: 0 0 90px rgb(185, 5, 230),
+              0 0 250px rgb(180, 5, 224),
+              0 0 350px rgb(180, 5, 224);
+ border-radius: 50%;
+position: absolute;
+}
+
+.bg-area .shedw:nth-child(3){
+  left:  0px;
+  top: 250px;
+  filter: blur(100px);
+}
+.bg-area .shedw:nth-child(4){
+  left:0px;
+  top: 250px;
+  filter: blur(100px);
+}
+.bg-area .shedw:nth-child(5){
+  right:  0px;
+  top: 250px;
+  filter: blur(100px);
+}
+.bg-area .shedw:nth-child(6){
+  right: 0px;
+  top: 250px;
+  filter: blur(100px);
+}
+
+/* .bg-area .shedw:nth-child(5){
+  width: 50px;
+  height: 50px;
+  left:50rem;
+  top: 250px;
+  background-color: rgba(204, 5, 230, 0.322);
+  box-shadow: 0 0 50px rgb(185, 5, 230),
+              0 0 100px rgb(180, 5, 224),
+              0 0 250px rgb(180, 5, 224);
+} */
+.bg-area .dot{
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 25px white,0 0 50px rgb(131, 0, 192);
+  position: absolute;
+  animation: dottransform 1s linear infinite;
+  
+}
+
+@keyframes dottransform {
+  100%{
+  transform: scale(2.4) translateZ(-10px);
+  }
+}
+.bg-area .dot:nth-child(1){
+top: 15rem;
+left: 10rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(2){
+top: 10rem;
+right:  10rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(3){
+top:5rem;
+left: 30rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(4){
+top: 30rem;
+left: 20rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(5){
+top: 12rem;
+left: 20rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(6){
+top: 18rem;
+left: 47rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(7){
+top: 33rem;
+left: 40rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(8){
+top: 30rem;
+right:  25rem;
+position: absolute;
+
+}
+.bg-area .dot:nth-child(9){
+top:12rem;
+right: 20rem;
+position: absolute;
+
+}
+
+.bg-area .img{
+  height: 100%;
+  width: 100%;
+}
+.bg-area .img img{
+  position: absolute;
+}
+.bg-area .img img:nth-child(1){
+  left: 14rem;
+  top: 5rem;
+  animation: movehtml 2s infinite  ease-in-out;
+}
+@keyframes movehtml {
+  0%{
+    top: 5rem;
+  }
+  50%{
+    top: 5.5rem;
+  }
+  100%{
+  top: 5rem;
+   
+  }
+}
+.bg-area .img img:nth-child(2){
+  right: 14rem;
+  top:4rem;
+  animation: moveRect 1.5s linear infinite ;
+}
+
+@keyframes moveRect{
+  0%{
+    transform: rotate(0);
+  }
+  100%{
+    transform: rotate(180deg);
+  }
+}
+.bg-area .img img:nth-child(3){
+  left:  14rem;
+  top: 18rem;
+  animation: movetelwon 4s infinite ease;
+}
+@keyframes movetelwon{
+  
+  50%{
+    transform: rotate(50deg);
+  }
+}
+
+.bg-area .img img:nth-child(4){
+  right: 14rem;
+   top: 18rem;
+  animation: movejs 2s linear infinite;
+  
+}
+@keyframes movejs{
+ 100%{
+  transform: scale(1.3) translateZ(-5px);
+ }
+}
+.benner-text{
+  text-align: center;
+  margin-top: 13rem;
+}
+.benner-text .btn-box{
+  background: rgb(234, 0, 255);
+  color: white;
+  font-weight: bold;
+  width: 20rem;
+  height: 65px;
+  margin-bottom: 20px;
+}
+.benner-text .btn-box:hover{
+  background: rgba(0, 0, 0, 0.692);
+  box-shadow: 0 0 8px white;
+}
+
+
+.benner-text  h1{
+  font-size: 65px;
+  color: white;
+  font-weight: bold;
+}
+.benner-text h1 span{
+  position: relative;
+  width: 400px;
+  height: 300px;
+  text-shadow: 50px 0 25px rgb(234, 0, 255),100px 0 50px rgb(234, 0, 255),0 0 75px rgb(234, 0, 255),150px 150px 100px rgb(234, 0, 255),0 0 150px rgb(234, 0, 255),0 0 175px rgb(234, 0, 255),0 0 200px rgb(234, 0, 255),0 0 250px rgb(234, 0, 255),0 0 300px rgb(234, 0, 255);
+}
+.benner-text h1 .sheddow{
+  width: 10rem ;
+  height:10rem;
+  position: absolute;
+  /* background: rgba(234, 0, 255, 0.062);
+   */
+   background:rgb(234, 0, 255) ;
+  left: -5rem;
+  top: 0;
+  border-radius: 50%;
+  filter: blur(100px);
+  box-shadow: 0  0 400px ;
+}
+
+.benner-text p{
+  font-size: 20px;
+  width: 590px;
+  text-align: center;
+margin: auto;
+color: rgba(255, 255, 255, 0.863);
+font-weight: 500;
+margin-top: 30px;
+margin-bottom: 30px;
+}
+
+
+#baner-area  .city{
+width: 100%;
+height: 220px;
+}
+#baner-area .layer{
+  width: 100%;
+}
+
+#Courses{
+  width: 100%;
+  background: #0d0518;
+}
+.headline-area{
+  margin-bottom: 5rem;
+  animation: appear 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+@keyframes appear {
+  from{
+    opacity: 0;
+    scale: 0;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+ .headline-area h2{
+  text-align: center;
+  color: rgb(171, 148, 226);
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+   font-family: "Space Grotesk", sans-serif;
+}
+  .headline-area .width-sheb{
+  width: 60px;
+  height: 12px;
+  border-radius: 2px;
+  background: linear-gradient(40deg, rgba(22, 0, 21, 0.979),#d710ffc5);
+ margin: 0 auto;
+
+}
+
+#Courses .courses-mein{
+    background: url(../imgese/grid-bg.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#Courses .courses-text{
+position: relative;
+  padding:  8rem 0;
+
+}
+
+
+#Courses .courses-text .triangle{
+  position: absolute;
+  top: -65px;
+  right: 0;
+  width: 200px;
+   animation: trianglani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+  }
+@keyframes trianglani {
+  from{
+    opacity: 0;
+   transform: translateX(-200px);
+  }
+  to{
+    opacity: 1;
+     transform: translateX(0);
+  }
+   
+}
+
+.item-area{
+display: flex;
+gap: 60px;
+margin-top: 40px;
+align-items: center;
+padding-bottom: 20px;
+justify-content: space-evenly;
+ animation: item-areaani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+@keyframes item-areaani {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+   scale: 1;
+  }
+   
+}
+
+/* rgba(86, 7, 102, 0.836) */
+.left .card{
+  background:  linear-gradient(60deg, rgba(17, 0, 16, 0.979),#d710ff);
+  position: relative;
+ padding: 25px;
+ width: 34rem;
+ border-radius: 20px;
+}
+.left .card .play-icon{
+  position: absolute;
+  top: 80px;
+  left: 150px;
+}
+.left .card-body h5{
+ font-weight: bold;
+ margin: 15px 0;
+ color: white;
+}
+.left .card-body .btn-card{
+  background:linear-gradient(45deg, rgba(1, 8, 105, 0.658), rgb(0, 153, 255)) ;
+  color: white;
+  font-weight: bold;
+  outline: none;
+}
+.left .card-body .btn-card:hover{
+  box-shadow: 0 0  5px white;
+  background: black;
+}
+
+.item-area .right h3{
+  font-size: 30px;
+color: rgba(190, 7, 151, 0.753);
+font-weight: bold;
+max-width: 400px;
+}
+.item-area .right p{
+  color: rgba(255, 255, 255, 0.836);
+  max-width: 490px;
+}
+.item-area .right .btn-prim{
+  background: rgb(144, 34, 178);
+ font-weight: bold;
+ margin-left: 10px;
+ color: white;
+}
+.item-area .right .btn-prim:hover{
+  box-shadow: 0 0 5px white;
+  background: black;
+}
+.secend {
+  text-align: right;
+}
+.secend .secend1 h3{
+  max-width: 490px;
+  color: aqua;
+}
+.secend .left  .card{
+  background:linear-gradient(45deg, rgb(1, 10, 141), rgb(0, 153, 255)) ;
+}
+.secend .left .card-body .btn-card{
+  background:linear-gradient(45deg, rgba(17, 0, 16, 0.979),#d710ff);
+  color: white;
+  font-weight: bold;
+  outline: none;
+}
+.secend .left .card-body .btn-card:hover{
+  box-shadow: 0 0  5px white;
+  background: black;
+}
+.courses-text{
+  position: relative;
+}
+.courses-text  .blue{
+  max-width: 10rem;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    border-radius: 50%;
+   animation: blueiconani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+  }
+
+@keyframes blueiconani {
+  from{
+    opacity: 0;
+   transform: translateX(-200px);
+  }
+  to{
+    opacity: 1;
+     transform: translateX(0);
+  }
+   
+}
+#Beginner{
+   background: #0d0518;
+  padding: 50px 0;
+  position: relative;
+}
+ #Beginner .beginner-wrepper .side-icon img:nth-child(1){
+  position: absolute;
+  top:80px;
+  left: 5rem;
+  height: 8rem;
+  animation: side-iconani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+  @keyframes side-iconani {
+  from{
+    opacity: 0;
+   transform: translateX(-200px);
+  }
+  to{
+    opacity: 1;
+     transform: translateX(0);
+  }
+   
+}
+ #Beginner .beginner-wrepper .side-icon img:nth-child(2){
+  position: absolute;
+  top:30px;
+  right: 5rem;
+  height: 8rem;
+  animation: side-iconanich2 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+   
+@keyframes side-iconanich2 {
+  from{
+    opacity: 0;
+   transform: translateY(-200px);
+  }
+  to{
+    opacity: 1;
+     transform: translateY(0);
+  }
+   
+}
+  #Beginner  .tex-area-item{
+    position: relative;
+    margin-top: 15rem;
+    
+  }
+ #Beginner  .tex-area-item .triangle{
+  position: absolute;
+  right: 0;
+  top: -7rem;
+  width: 12rem;
+  animation: triangle22 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+ @keyframes triangle22 {
+  from{
+    opacity: 0;
+   transform: translateX(-200px);
+  }
+  to{
+    opacity: 1;
+     transform: translateX(0);
+  }
+   
+}
+#Beginner{
+   background: url(../imgese/globe.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+  #Beginner  .tex-area-item{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+ #Beginner  .tex-area-item .left img{
+  height: 38rem;
+  width: 18rem;
+   animation: leftimgani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+  @keyframes leftimgani {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+ #Beginner  .tex-area-item .right h3{
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+  margin: 30px 0;
+  animation: righthedeing 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+   @keyframes righthedeing {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+ #Beginner  .tex-area-item .right .reting{
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(45deg,#cf25d4, rgba(59, 0, 94, 0.979));
+  border-radius: 20px;
+  padding: 50px 50px;
+  max-width: 35rem;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.534);
+  margin: 2rem 0;
+  animation: retingarea 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+    @keyframes retingarea {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+ #Beginner  .tex-area-item .right .reting .Worldwide h4{
+  font-size:45px;
+  font-weight: bold;
+  color: white;
+ }
+ #Beginner  .tex-area-item .right .reting .Worldwide p{
+  font-size:18px;
+  font-weight: 400;
+  color: white;
+  margin: 0;
+  text-align: center;
+ }
+ #Beginner  .tex-area-item .right .reting .Worldwide .ster{
+  display: flex;
+ }
+ #Beginner  .tex-area-item .right .reting .Worldwide .ster img{
+  width: 40px;
+  position: relative;
+  top: -15px;
+  left: 5px;
+ }
+ #Beginner  .tex-area-item .right p{
+  max-width: 35rem;
+  color: white;
+ line-height: 30px;
+font-weight: 500;
+font-size: 18px;
+animation: rightp 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+    @keyframes rightp {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+  #Beginner  .tex-area-item .right .icon-stor{
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+    animation: iconstorani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+  }
+      @keyframes iconstorani {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+#Success{
+  padding: 10rem 0;
+  position: relative;
+}
+#Success .Success-wrepper .box-area {
+  display: flex;
+  gap: 20px;
+  animation: boxarea 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+      @keyframes boxarea {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+   
+}
+#Success .Success-wrepper .box-area .box-item{
+  max-width: 20rem;
+  background: linear-gradient(45deg,#ce25d4b4, rgba(59, 0, 94, 0.979));
+  padding: 40px 30px 20px 30px;
+  border-radius:20px;
+}
+.box-area .box-item .count{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+.shevicon{
+font-size: 100px;
+ height: 45px;
+line-height: 1;
+color: white;
+}
+.bachno{
+  background: linear-gradient(45deg, rgba(14, 0, 94, 0.74),rgba(0, 255, 255, 0.658)) ;
+  padding: 5px 10px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  color: whitesmoke;
+}
+
+#Success .Success-wrepper .box-area .box-item .text{
+  color: rgba(255, 255, 255, 0.842);
+  margin-top: 40px;
+  font-weight: bold;
+}
+.box-area .box-item p span{
+  color: goldenrod;
+  font-weight: bold;
+  font-size: 18px;
+}
+.box-area .box-item .ft-area{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.box-area .box-item .ft-area .left img{
+ width: 50px;
+ border-radius:50%;
+}
+.box-area .box-item .ft-area .right h5{
+  color: white;
+}
+.box-area .box-item .ft-area .right p{
+  margin: 0;
+  color: rgba(255, 255, 255, 0.699);
+  font-weight: bold;
+}
+.box-area .box-item .ft-area .right .Junior{
+  color: rgba(255, 255, 255, 0.425);
+  font-weight: 600;
+}
+ .triansvg{
+  position: absolute;
+  left: 0;
+  bottom: -10rem;
+    animation: triansvg 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+ }
+      @keyframes triansvg {
+  from{
+    opacity: 0;
+   transform: translateX(-200px);
+  }
+  to{
+    opacity: 1;
+       transform: translateX(0px);
+  }
+   
+}
+#mission {
+  padding: 10rem 0;
+  position: relative;
+}
+#mission .mission-wrepper .blue-square{
+  position: absolute;
+  top: 0rem;
+  right: 0;
+  width: 10rem;
+   animation: blue-squareani 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+      @keyframes blue-squareani {
+  from{
+    opacity: 0;
+   transform: translateY(-200px);
+  }
+  to{
+    opacity: 1;
+       transform: translateY(0px);
+  }
+   
+}
+#mission .mission-wrepper .mission-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+   animation: mission-area 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+     @keyframes mission-area {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+     scale: 1;
+  }
+   
+}
+#mission .mission-wrepper .mission-area .left img{
+  width: 42rem;
+  height: 25rem;
+  border-radius: 20px;
+}
+#mission .mission-wrepper .mission-area .right p{
+  color: white;
+  max-width: 30rem;
+  font-size: 16px;
+}
+#mission .mission-wrepper .mission-area .right p span{
+  color: #cf25d4;
+  font-weight: bold;
+}
+
+footer{
+  padding: 50px 70px;
+  background:linear-gradient(90deg,rgba(0, 0, 0, 0.158),rgba(0, 255, 255, 0.158),rgba(0, 0, 0, 0.041));
+  position: relative;
+  overflow: hidden;
+}
+
+footer .net{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: -999;
+}
+
+footer .item-atea{
+  display: flex;
+  justify-content: space-between;
+}
+footer .item-atea .first P{
+  color: rgba(255, 255, 255, 0.753);
+  max-width: 20rem;
+  font-size: 14px;
+}
+
+
+footer .item-atea .secend ul li{
+ text-align: left;
+ list-style: none;
+ padding: 10px 20px;
+ border-radius: 10px;
+}
+footer .item-atea .secend ul li:hover{
+  background: rgba(255, 255, 255, 0.123);
+}
+footer .item-atea .secend ul li a{
+  text-decoration: none;
+  font-size: 16px;
+  color: white;
+  font-weight: bold;
+}
+
+ footer .item-atea  .three p{
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+ }
+ footer .item-atea  .three img{
+  margin-right: 20px;
+  cursor: pointer;
+ }
+footer h6{
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+}
+ footer .ssl{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ }
+ footer .ssl p{
+ font-size: 20px;
+ font-weight: bold;
+ color: white;
+
+ }
